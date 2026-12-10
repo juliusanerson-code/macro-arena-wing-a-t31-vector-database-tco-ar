@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-a-t31-vector-database-tco-ar.pages.dev/sitemap.xml
